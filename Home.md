@@ -19,3 +19,4 @@ Show the top 5 trips
 # Planned Features
 
 * Recommended trips based on what is the cheapest
+* Season tickets
