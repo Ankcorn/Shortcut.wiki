@@ -16,7 +16,12 @@ Show the top 5 trips
 * Any additional people travelling
 * Class
 
+## What's in it for the TVM manufacturers?
+
+* More information for marketing
+
 # Planned Features
 
 * Recommended trips based on what is the cheapest
 * Season tickets
+* Being able to add payment details for easy access
