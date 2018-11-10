@@ -25,3 +25,4 @@ Show the top 5 trips
 * Recommended trips based on what is the cheapest
 * Season tickets
 * Being able to add payment details for easy access
+* Design
