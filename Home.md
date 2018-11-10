@@ -26,3 +26,5 @@ Show the top 5 trips
 * Season tickets
 * Being able to add payment details for easy access
 * Design
+* Ease of claiming pre-purchased tickets
+* I18n 
